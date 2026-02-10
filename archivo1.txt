@@ -5,3 +5,4 @@ linea solo rama develop
 
 
 linea para observar diferencia en repositorios locales y remotos
+linea para mirar los comics en un push
